@@ -112,11 +112,11 @@ Run all cells top to bottom — later cells depend on dataframes and functions d
 
 - Rushing production shows a positive but weaker relationship: **RushTD** (0.57) and **RushYds** (0.41) correlate positively with wins, while **RushYds/Att** (0.20) is only weakly associated — suggesting rushing volume and scoring matter more than per-carry efficiency.
 
-- Turnover-related metrics (**TO%, Fumbles Lost, Interceptions**) show weak negative correlations, consistent with turnovers slightly reducing win likelihood but not dominating outcomes.
+- Turnover-related metrics (**TO%, Fumbles Lost, Interceptions**) show negative correlations with wins. This is an association in the analyzed season, not evidence that these metrics independently cause changes in wins.
 
 - Penalty-related metrics (**Penalties, PenYds, 1stDByPen**) show weak positive correlations, which is likely incidental rather than causal — teams that run more plays and sustain more drives may simply accumulate more penalties along the way.
 
-- Overall, **offensive efficiency and cumulative scoring contributions (Score%, Yds/PassAtt, ExpectedPoints)** show the strongest association with wins, with passing production close behind. No single statistic dominates, and rushing efficiency in particular shows only a weak relationship with winning.
+- Overall, **offensive efficiency and cumulative scoring contributions (Score%, Yds/PassAtt, ExpectedPoints)** show the strongest pairwise associations with wins, with passing production close behind. These correlations do not establish independent effects or causation. No single statistic dominates, and rushing efficiency in particular shows only a weak relationship with winning.
 
 ---
 
