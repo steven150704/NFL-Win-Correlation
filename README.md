@@ -181,7 +181,7 @@ At n=32, nothing in the model reached conventional significance despite a good R
 
 - The single-season findings above are based on n=32 teams — a small sample for ranking 16 predictor variables by correlation strength, which is part of why the multi-season extension was added.
 - The multi-season analysis treats each team-season as an independent observation, which isn't strictly true (the same team across different years isn't fully independent of itself). This is a standard simplification for this kind of project, but worth keeping in mind rather than treating this as 128 truly independent samples.
-- These are still Pearson correlations and a small 4-feature OLS regression rather than a fully controlled multivariate model. Thr regression addresses collinearity between the top few stats, but wasn't extended to the full 16-variable set.
+- These are still Pearson correlations and a small 4-feature OLS regression rather than a fully controlled multivariate model. The regression addresses collinearity between the top few stats, but wasn't extended to the full 16-variable set.
 
 ---
 
