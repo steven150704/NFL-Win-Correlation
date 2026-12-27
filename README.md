@@ -197,7 +197,7 @@ At n=32, none of the four coefficients reached conventional significance in the 
 
 - **Test for non-linear relationships.** Pearson correlation and OLS both assume linearity. It's plausible some stats matter differently at the extremes (e.g. turnovers might barely matter until a threshold, then hurt sharply). This is something that could be checked with a tree-based model or polynomial terms. 
 
-- **Extend further back in time.** Four seasons (n=128) is still a modest sample for 16 variables. Pulling 2015–2020 in addition would both grow the sample and let the analysis check whether these relationships have shifted as the league has become more pass-heavy over time, while still being relevant to modern play styles.
+- **Extend further back in time.** Four seasons (n=128) is still a modest sample for 17 offensive metrics. Pulling 2015–2020 in addition would both grow the sample and let the analysis check whether these relationships have shifted as the league has become more pass-heavy over time, while still being relevant to modern play styles.
 
 ---
 
