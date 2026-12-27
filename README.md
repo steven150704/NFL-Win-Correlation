@@ -157,10 +157,10 @@ A single season (2023, n=32 teams) is a small sample for examining correlations 
 | Penalties | 0.22 | -0.07 |
 | PenYds | 0.34 | 0.00 |
 
-The top-line finding is consistent across the two samples: **Score%, ExpectedPoints, and Yds/PassAtt have the strongest positive correlations with wins.** These are associations, not evidence that the metrics independently cause wins. Two things change meaningfully with more data:
+The top-line finding is consistent across the two samples: **Score%, ExpectedPoints, and Yds/PassAtt have the strongest positive correlations with wins.** These are pairwise associations, not evidence that the metrics independently predict or cause wins. Two things change meaningfully across the samples:
 
 - **Turnovers matter more than the single-season data suggested.** `TO%`, `TO`, and `Int` all show a much stronger negative relationship with wins once the sample grows (roughly -0.13 → -0.43). The 2023-only sample was too small to pick this up reliably.
-- **The penalty correlations were noise.** `Penalties` and `PenYds` looked weakly positive in 2023 alone but flatten to roughly zero across four seasons, consistent with the incidental relationship suspected in the single-season findings — teams that run more plays picking up more penalties along the way, rather than penalties themselves being linked to winning.
+- **The penalty correlations weaken across seasons.** `Penalties` and `PenYds` look weakly positive in 2023 alone but are close to zero in the pooled four-season data. This change suggests the single-season relationships may have been incidental; the analysis does not establish an independent relationship between penalties and winning.
 
 ### Multi-Season Regression
 
